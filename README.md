@@ -1,7 +1,5 @@
 # TWITTER CLONE
 
-![Demo App]
-
 
 
 Some Features:
